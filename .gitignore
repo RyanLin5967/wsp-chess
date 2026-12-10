@@ -1,0 +1,6 @@
+.*.cmd
+*.o
+engine/src/wsp
+engine/src/stockfish
+media/
+tools/
